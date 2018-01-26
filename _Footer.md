@@ -1,0 +1,2 @@
+#2018-01-26
+Ändrade lite i gridsystemet, men fick sedan förklarat för mig att gridsystemet inte ska vara mobilanpassat i sig, utan ska fixas i media querys. Jag kommer behöva göra om gridsystemet med andra ord. Gjorde en logga som tog väldigt lång tid att ta reda på hur den fungerar. Loggan blev bra tillslut men kommer som sagt behöva göra om den också eftersom måtten inte stämmer. Mycket att göra hemma. 
