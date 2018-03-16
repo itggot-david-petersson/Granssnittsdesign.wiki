@@ -15,3 +15,11 @@
 ##Vad ska jag göra nästa gång?
 * Vara färdig
 
+#2018-03-02
+##Vad har jag gjort idag?
+*Försökt slänga ihop alla css filer till ett dokument samt skapa en layout för alla html dokument o.s.v.
+##Vad var svårt?
+*Att förstå vad som faktiskt skedde och varför jag skulle "förstöra" min webbsida. Sen att helt enkelt veta hur jag skulle göra.
+##Vad ska jag göra nästa gång?
+*Vara färdig med detta så att jag kan börja på med photoshop.
+
