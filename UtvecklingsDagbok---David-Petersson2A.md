@@ -15,7 +15,7 @@
 ##Vad ska jag göra nästa gång?
 * Vara färdig
 
-#2018-03-02
+#2018-03-16
 ##Vad har jag gjort idag?
 *Försökt slänga ihop alla css filer till ett dokument samt skapa en layout för alla html dokument o.s.v.
 ##Vad var svårt?
